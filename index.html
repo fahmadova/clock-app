@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Clock App</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Lora:ital,wght@0,500;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+    
+  </head>
+  <body>
+    <main>
+      <section class="quote">
+        <div>
+          <p id="quote-text"></p>
+          <p id="quote-author"></p>
+        </div>
+        <button id="refresh" type="button" aria-label="Yeni sitat">
+          <img src="./assets/desktop/icon-refresh.svg" alt="" />
+        </button>
+      </section>
+      <section class="clock">
+        <p class="greeting">
+          <img id="greeting-icon" src="./assets/desktop/icon-sun.svg" alt="" />
+          <span><span id="greeting">Good morning</span>, it's currently</span>
+        </p>
+        <p class="time">
+          <span id="time">11:37</span>
+          <span id="timezone-abbr">+04</span>
+        </p>
+        <p class="location">
+          in <span id="city">Baku</span>, <span id="country">AZ</span>
+        </p>
+      </section>
+      <button id="toggle" class="toggle" type="button" aria-expanded="false">
+        <span id="toggle-text">More</span>
+        <img
+          id="toggle-icon"
+          src="./assets/desktop/icon-arrow-down.svg"
+          alt=""
+        />
+      </button>
+
+      <section id="details" class="details">
+        <div>
+          <p>Current timezone</p>
+          <p id="timezone">Asia/Baku</p>
+        </div>
+        <div>
+          <p>Day of the year</p>
+          <p id="day-of-year">347</p>
+        </div>
+        <div>
+          <p>Day of the week</p>
+          <p id="day-of-week">7</p>
+        </div>
+        <div>
+          <p>Week number</p>
+          <p id="week-number">50</p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
